@@ -1,1 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clube do Desconto</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0a15;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    padding: 24px 8%;
+    border-bottom: 1px solid #292137;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header span {
+    color: #a78bfa;
+}
+
+.hero {
+    padding: 100px 8%;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at top, #352064, #0d0a15 70%
+    );
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid #8b5cf6;
+    border-radius: 30px;
+    color: #c4b5fd;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 80px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #b9b3c8;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 30px;
+    background: #7c3aed;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #171121;
+    border: 1px solid #30243f;
+    padding: 28px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.card p, section p {
+    color: #b9b3c8;
+}
+
+.status {
+    padding: 25px;
+    background: #171121;
+    border-left: 4px solid #a78bfa;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 8%;
+    border-top: 1px solid #292137;
+    color: #9991a8;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    clube<span>do desconto.</span>
+</header>
+
+<div class="hero">
+    <div class="badge">TECNOLOGIA E ECONOMIA</div>
+
+    <h1>Mais ofertas.<br>
+    <span>Menos gastos.</span></h1>
+
+    <p>
+        Uma plataforma independente desenvolvida para
+        acompanhar preços, identificar oportunidades
+        de economia e organizar ofertas do Mercado Livre.
+    </p>
+
+    <a class="button" href="#funcionalidades">
+        Conheça a plataforma
+    </a>
+</div>
+
+<section id="funcionalidades">
+    <h2>Funcionalidades</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>01 — Monitoramento</h3>
+            <p>Consulta de produtos, preços e disponibilidade
+            por meio de integrações autorizadas.</p>
+        </div>
+
+        <div class="card">
+            <h3>02 — Histórico de preços</h3>
+            <p>Registro e acompanhamento de alterações
+            nos valores dos produtos consultados.</p>
+        </div>
+
+        <div class="card">
+            <h3>03 — Organização inteligente</h3>
+            <p>Classificação de produtos por categorias
+            e organização de oportunidades de economia.</p>
+        </div>
+
+        <div class="card">
+            <h3>04 — Validação de ofertas</h3>
+            <p>Verificação de informações antes de preparar
+            uma oferta para divulgação.</p>
+        </div>
+
+        <div class="card">
+            <h3>05 — Controle de divulgação</h3>
+            <p>Gerenciamento da fila de ofertas e registro
+            das tentativas de publicação.</p>
+        </div>
+
+        <div class="card">
+            <h3>06 — Segurança</h3>
+            <p>Autenticação OAuth 2.0 com PKCE e
+            proteção das credenciais de integração.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Estado do projeto</h2>
+
+    <div class="status">
+        <h3>Em desenvolvimento e integração</h3>
+        <p>
+            O painel de gerenciamento está desenvolvido.
+            A coleta autenticada de produtos aguarda
+            autorização do Mercado Livre.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Sobre o Clube do Desconto</h2>
+
+    <p>
+        O Clube do Desconto é um projeto independente
+        voltado à pesquisa e organização de ofertas para
+        divulgação no programa de afiliados.
+        Não representa oficialmente o Mercado Livre.
+    </p>
+</section>
+
+<section>
+    <h2>Privacidade e segurança</h2>
+
+    <p>
+        Esta página pública não solicita senhas,
+        credenciais ou informações bancárias.
+        A autenticação da integração é realizada
+        por meio do fluxo oficial OAuth do Mercado Livre.
+        Credenciais e tokens não são publicados nesta página.
+    </p>
+</section>
+
+<footer>
+    © 2026 Clube do Desconto.
+    Projeto independente de tecnologia e afiliados.
+</footer>
+
+</body>
+</html>
